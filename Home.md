@@ -1,5 +1,5 @@
 # Závěrečný projekt QoS
-Budeme se zabírat Qos v třech případech ruzných zařízení - **cisco, microtic a openwrt.**
+Budeme se zabírat Qos v třech případech ruzných zařízení - **cisco, mikrotik a openwrt.**
 **Co můžeme pomocí QoSu dělat?
 * omezit provoz - tedy nastavit maximální pásmo, které může být použito
 * vyhradit provoz - nastavit minimální (a občas stejné maximální) pásmo, které může být použito
@@ -13,7 +13,7 @@ Budeme se zabírat Qos v třech případech ruzných zařízení - **cisco, micr
 * [youtube1](https://www.youtube.com/watch?v=q0S8YvXDj)
 * [cisco](http://www.samuraj-cz.com/clanek/cisco-qos-1-uvod-do-quality-of-service-a-diffserv/)
 
-**Microtic:**
+**Mikrotik:**
 * [info](http://www.slideshare.net/czhuhu/mikrotik-oszaklady-17001394)
 * [youtube](https://www.youtube.com/watch?v=q0S8Ynaas)
 * [youtube1](https://www.youtube.com/watch?v=q0S8dfdo)
