@@ -14,7 +14,7 @@ Budeme se zabírat Qos v třech případech ruzných zařízení - **cisco, micr
 * [cisco](http://www.samuraj-cz.com/clanek/cisco-qos-1-uvod-do-quality-of-service-a-diffserv/)
 
 **Microtic:**
-[info](http://www.slideshare.net/czhuhu/mikrotik-oszaklady-17001394)
+* [info](http://www.slideshare.net/czhuhu/mikrotik-oszaklady-17001394)
 
 **Openwrt:**
-[info](http://wiki.openwrt.org/doc/uci/qos)
+* [info](http://wiki.openwrt.org/doc/uci/qos)
