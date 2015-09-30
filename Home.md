@@ -15,6 +15,10 @@ Budeme se zabírat Qos v třech případech ruzných zařízení - **cisco, micr
 
 **Microtic:**
 * [info](http://www.slideshare.net/czhuhu/mikrotik-oszaklady-17001394)
+* [youtube](https://www.youtube.com/watch?v=q0S8Ynaas)
+* [youtube1](https://www.youtube.com/watch?v=q0S8dfdo)
 
 **Openwrt:**
 * [info](http://wiki.openwrt.org/doc/uci/qos)
+* [youtube](https://www.youtube.com/watch?v=q0S8Zubt)
+* [youtube1](https://www.youtube.com/watch?v=q0SBDih)
