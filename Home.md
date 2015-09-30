@@ -8,7 +8,13 @@ Budeme se zabírat Qos v třech případech ruzných zařízení - **cisco, micr
 * spravedlivě rozdělit pásmo - přichází různý provoz a všechen má odejít jedním (pomalejším) portem, můžeme zařídit, aby jeden provoz neobsadil odchozí pásmo a ostatní nebyl pouze zahazován, ale aby se pásmo spravedlivě rozdělovalo
 
 
-**Začneme zařízením Ciscem:**
+**Cisco:**
 * [youtube](https://www.youtube.com/watch?v=q0S8Ynvjt)
 * [youtube1](https://www.youtube.com/watch?v=q0S8YvXDj)
 * [cisco](http://www.samuraj-cz.com/clanek/cisco-qos-1-uvod-do-quality-of-service-a-diffserv/)
+
+**Microtic:**
+[info](http://www.slideshare.net/czhuhu/mikrotik-oszaklady-17001394)
+
+**Openwrt:**
+[info](http://wiki.openwrt.org/doc/uci/qos)
