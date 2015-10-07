@@ -7,13 +7,13 @@ Budeme se zabírat Qos v třech případech ruzných zařízení - **cisco, mikr
 * třídit provoz - rozdělit provoz do kategorií podle řady parametrů
 * spravedlivě rozdělit pásmo - přichází různý provoz a všechen má odejít jedním (pomalejším) portem, můžeme zařídit, aby jeden provoz neobsadil odchozí pásmo a ostatní nebyl pouze zahazován, ale aby se pásmo spravedlivě rozdělovalo
 
-
-**Cisco:**
-* [cisco](http://www.samuraj-cz.com/clanek/cisco-qos-1-uvod-do-quality-of-service-a-diffserv/)
-
 **Mikrotik:**
+* K dispozici mám router od mikrotiku RB2011UiAS-2HnD-IN
 * [info](http://www.slideshare.net/czhuhu/mikrotik-oszaklady-17001394)
 * [youtube](www.youtube.com/watch?v=9TW5xCHrjeM)
 
 **Openwrt:**
 * [info](http://wiki.openwrt.org/doc/uci/qos)
+
+**Cisco:**
+* [cisco](http://www.samuraj-cz.com/clanek/cisco-qos-1-uvod-do-quality-of-service-a-diffserv/)
