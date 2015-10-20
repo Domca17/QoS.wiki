@@ -11,6 +11,7 @@ Budeme se zabírat Qos v třech případech ruzných zařízení - **cisco, mikr
 * K dispozici mám router od mikrotiku RB2011UiAS-2HnD-IN
 * [info](http://www.slideshare.net/czhuhu/mikrotik-oszaklady-17001394)
 * [youtube](www.youtube.com/watch?v=9TW5xCHrjeM)
+* [postup](http://wiki.mikrotik.com/wiki/NetworkPro_on_Quality_of_Service)
 
 **Openwrt:**
 * [info](http://wiki.openwrt.org/doc/uci/qos)
