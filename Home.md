@@ -1,6 +1,6 @@
 # Závěrečný projekt QoS
 Budeme se zabírat Qos v třech případech ruzných zařízení - **cisco, mikrotik a openwrt.**
-**Co můžeme pomocí QoSu dělat?
+** Co můžeme pomocí QoSu dělat?
 * omezit provoz - tedy nastavit maximální pásmo, které může být použito
 * vyhradit provoz - nastavit minimální (a občas stejné maximální) pásmo, které může být použito
 * prioritizovat provoz - upřednostnit nějaký provoz před ostatním, aby nedocházelo ke zpoždění
