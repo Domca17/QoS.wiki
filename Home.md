@@ -18,3 +18,6 @@ Budeme se zabírat Qos v třech případech ruzných zařízení - **cisco, mikr
 
 **Cisco:**
 * [cisco](http://www.samuraj-cz.com/clanek/cisco-qos-1-uvod-do-quality-of-service-a-diffserv/)
+
+[dj](http://www.cisco.com/c/en/us/td/docs/ios-xml/ios/qos/command/qos-cr-book/qos-n1.html#wp3814598431)
+2.1.4.2
