@@ -21,3 +21,4 @@ Budeme se zabírat Qos v třech případech ruzných zařízení - **cisco, mikr
 
 [dj](http://www.cisco.com/c/en/us/td/docs/ios-xml/ios/qos/command/qos-cr-book/qos-n1.html#wp3814598431)
 2.1.4.2
+[rate](http://www.cisco.com/c/en/us/td/docs/ios/12_2/qos/command/reference/fqos_r/qrfcmd8.html#wp1037428)
