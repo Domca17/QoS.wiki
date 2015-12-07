@@ -24,7 +24,7 @@ Budeme se zabírat Qos v třech případech ruzných zařízení - **cisco, mikr
 [rate](http://www.cisco.com/c/en/us/td/docs/ios/12_2/qos/command/reference/fqos_r/qrfcmd8.html#wp1037428)
 
 ## konfigurace
-yourname#show run
+`yourname#show run
 Building configuration...
 
 Current configuration : 5108 bytes
@@ -213,3 +213,4 @@ line vty 5 15
 scheduler allocate 20000 1000
 !         
 end
+`
